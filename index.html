@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pooja Naik - Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Floating Particles -->
+  <div class="particles">
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="logo">Portfolio</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+     
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1 class="animate">Hi, I'm <span>Pooja Naik</span></h1>
+      <p class="animate">Web Developer | Programmer | Problem Solver</p>
+      <div class="hero-btns animate">
+        <a href="#projects" class="btn btn-glow">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="scroll-down">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section-block">
+    <h2 class="section-title animate">About Me</h2>
+    <div class="about-content">
+      <div class="profile-image animate">
+        <img src="me.jpeg" alt="Profile Picture" />
+      </div>
+      <div class="about-text animate">
+        <p>I'm a passionate web developer and programmer specializing in C/C++. With a strong foundation in problem-solving, I thrive on tackling complex challenges through logical thinking and creative approaches.</p>
+        <p>My journey in technology began during my college years where I discovered my love for coding. Since then, I've been continuously expanding my skillset and staying updated with the latest industry trends.</p>
+        <div class="personal-info">
+          <div><i class="fas fa-user"></i> <span>Pooja Jagannath Naik</span></div>
+          <div><i class="fas fa-envelope"></i> <span>nkpooja266@gmail.com</span></div>
+          <div><i class="fas fa-map-marker-alt"></i> <span>Mangaluru, India</span></div>
+          <div><i class="fas fa-graduation-cap"></i> <span>Bachelor of Engineering in Computer Science</span></div>
+        </div>
+        <a href="./poojanaik.pdf" download class="btn btn-outline">Download Resume</a>
+
+      </div>
+    </div>
+  </section>
+
+<!-- Skills Section -->
+<section id="skills" class="section-block">
+  <h2 class="section-title">My Skills</h2>
+  <div class="skills-container">
+
+    <!-- Programming -->
+    <div class="skill-category">
+      <h3><i class="fas fa-code"></i> Programming</h3>
+      <div class="skill-bar">
+        <div class="skill-name">C/C++</div>
+        <div class="skill-level" style="width: 90%;"></div>
+      </div>
+      <div class="skill-bar">
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-level" style="width: 85%;"></div>
+      </div>
+      <div class="skill-bar">
+        <div class="skill-name">Python</div>
+        <div class="skill-level" style="width: 55%;"></div>
+      </div>
+    </div>
+
+    <!-- Web Development -->
+    <div class="skill-category">
+      <h3><i class="fas fa-laptop-code"></i> Web Development</h3>
+      <div class="skill-bar">
+        <div class="skill-name">HTML/CSS</div>
+        <div class="skill-level" style="width: 95%;"></div>
+      </div>
+      <div class="skill-bar">
+        <div class="skill-name">React</div>
+        <div class="skill-level" style="width: 50%;"></div>
+      </div>
+      <div class="skill-bar">
+        <div class="skill-name">Node.js</div>
+        <div class="skill-level" style="width: 65%;"></div>
+      </div>
+    </div>
+
+    <!-- Tools & Technologies -->
+    <div class="skill-category">
+      <h3><i class="fas fa-tools"></i> Tools & Technologies</h3>
+      <div class="skill-bar">
+        <div class="skill-name">Git</div>
+        <div class="skill-level" style="width: 85%;"></div>
+      </div>
+      <div class="skill-bar">
+        <div class="skill-name">SQL</div>
+        <div class="skill-level" style="width: 70%;"></div>
+      </div>
+      <div class="skill-bar">
+        <div class="skill-name">Bubble</div>
+        <div class="skill-level" style="width: 90%;"></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Projects Section -->
+  <section id="projects" class="section-block">
+    <h2 class="section-title animate">My Projects</h2>
+    <div class="project-grid">
+      <div class="project-card animate">
+        <div class="project-image">
+          <img src="medbot.jpeg" alt="Medbot" />
+        </div>
+        <div class="project-content">
+          <h3>Medbot</h3>
+          <p>AI-powered healthcare assistant providing personalized medical advice and symptom analysis with a user-friendly interface.</p>
+          <div class="project-tech">
+            <span>React</span>
+            <span>Node.js</span>
+          </div>
+          <a href="https://med-bot-xi.vercel.app/" class="btn" target="_blank">View Project</a>
+        </div>
+      </div>
+      
+      <div class="project-card animate">
+        <div class="project-image">
+          <img src="swift.jpeg" alt="SwiftServe" />
+        </div>
+        <div class="project-content">
+          <h3>SwiftServe</h3>
+          <p>Restaurant management platform with real-time menu updates and seamless customer ordering experience.</p>
+          <div class="project-tech">
+            <span>Node.js</span>
+          </div>
+          <a href="https://assignment-swiftserve.vercel.app/" class="btn" target="_blank">View Project</a>
+        </div>
+      </div>
+      
+      <div class="project-card animate">
+        <div class="project-image">
+          <img src="cake.jpeg" alt="Sweet Delights" />
+        </div>
+        <div class="project-content">
+          <h3>Sweet Delights</h3>
+          <p>E-commerce platform for a boutique bakery showcasing delicious cakes with an intuitive shopping experience.</p>
+          <div class="project-tech">
+            <span>HTML/CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <a href="https://assignment-2-phi-lilac.vercel.app/" class="btn" target="_blank">View Project</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+   
+   
+
+  <!-- Contact Section -->
+  <section id="contact" class="section-block">
+    <h2 class="section-title animate">Contact Me</h2>
+    <div class="contact-container">
+      <div class="contact-info animate">
+        <h3>Get in Touch</h3>
+        <p>I'm currently available for freelance work and full-time positions. Feel free to reach out to discuss opportunities or just say hello!</p>
+        
+        <div class="contact-details">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p>nkpooja266@gmail.com</p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 70198 11094</p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Location</h4>
+              <p>Mangaluru, Karnataka, India</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/pooja-naik-946971284" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/poojanaik06/" target="_blank"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+      
+      <div class="contact-form animate">
+        <form id="contact-form">
+          <div class="form-group">
+            <input type="text" name="name" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" name="email" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <input type="text" name="subject" placeholder="Subject" required />
+          </div>
+          <div class="form-group">
+            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-glow">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">Portfolio</div>
+      <p>Creating meaningful solutions through technology</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="copyright">
+        &copy; 2026 Pooja Jagannath Naik. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
